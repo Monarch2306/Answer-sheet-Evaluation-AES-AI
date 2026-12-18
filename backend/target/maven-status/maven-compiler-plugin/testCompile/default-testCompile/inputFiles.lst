@@ -1,0 +1,11 @@
+C:\Users\AES Aura\AES-QA-main\backend\src\test\java\com\aes\analytics\AnalyticsServiceTest.java
+C:\Users\AES Aura\AES-QA-main\backend\src\test\java\com\aes\answersheets\FileStorageServiceTest.java
+C:\Users\AES Aura\AES-QA-main\backend\src\test\java\com\aes\auth\AuthServiceTest.java
+C:\Users\AES Aura\AES-QA-main\backend\src\test\java\com\aes\common\ResourceAuthorizationServiceTest.java
+C:\Users\AES Aura\AES-QA-main\backend\src\test\java\com\aes\evaluations\EvaluationProgressBroadcasterTest.java
+C:\Users\AES Aura\AES-QA-main\backend\src\test\java\com\aes\exams\ExamPdfImportServiceTest.java
+C:\Users\AES Aura\AES-QA-main\backend\src\test\java\com\aes\exams\ExamServiceTest.java
+C:\Users\AES Aura\AES-QA-main\backend\src\test\java\com\aes\questions\QuestionServiceTest.java
+C:\Users\AES Aura\AES-QA-main\backend\src\test\java\com\aes\rubrics\RubricServiceTest.java
+C:\Users\AES Aura\AES-QA-main\backend\src\test\java\com\aes\similarity\AnswerSimilarityCalculatorTest.java
+C:\Users\AES Aura\AES-QA-main\backend\src\test\java\com\aes\similarity\SimilarAnswerServiceTest.java

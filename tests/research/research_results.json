@@ -1,0 +1,28 @@
+{
+  "datasetDisclaimer": "This is a SMALL, HAND-CONSTRUCTED SYNTHETIC dataset for demonstrating the research evaluation methodology end-to-end. It is NOT a validated real-world accuracy benchmark. Replace with real, teacher-marked student answers (see DATASET section of README) before citing any accuracy figure produced from this file.",
+  "sampleSize": 13,
+  "baselines": {
+    "A_keyword": {
+      "MAE": 1.308,
+      "Pearson": 0.861,
+      "Spearman": 0.842,
+      "within1MarkAgreementPercent": 53.8
+    },
+    "B_tfidf": {
+      "MAE": 2.532,
+      "Pearson": 0.869,
+      "Spearman": 0.91,
+      "within1MarkAgreementPercent": 30.8
+    },
+    "C_proposed_hybrid": {
+      "MAE": 2.231,
+      "Pearson": 0.893,
+      "Spearman": 0.867,
+      "within1MarkAgreementPercent": 38.5
+    }
+  },
+  "system": {
+    "manualReviewRatePercent": 100.0,
+    "avgHybridProcessingTimeMs": 4.33
+  }
+}

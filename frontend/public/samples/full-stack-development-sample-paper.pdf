@@ -1,0 +1,98 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 4230 >>
+stream
+BT /F2 16 Tf 52 740 Td (Title: Full Stack Development - Mid-Term Question Paper) Tj ET
+BT /F1 11 Tf 52 716 Td (Subject: Full Stack Development) Tj ET
+BT /F1 11 Tf 52 700 Td (Total Marks: 50) Tj ET
+BT /F1 10 Tf 52 684 Td (Instructions: Answer all 5 questions. Model answers are included below each question.) Tj ET
+BT /F2 11 Tf 52 657 Td (Q1. Explain the REST architectural constraints and compare RESTful APIs with) Tj ET
+BT /F2 11 Tf 52 641 Td (GraphQL for modern full-stack web applications. [10 Marks]) Tj ET
+BT /F1 10 Tf 52 625 Td (Answer: REST \(Representational State Transfer\) relies on six architectural) Tj ET
+BT /F1 10 Tf 52 610 Td (constraints: client-server separation, statelessness, cacheability, uniform interface,) Tj ET
+BT /F1 10 Tf 52 595 Td (layered system, and optional code-on-demand. REST uses resource-oriented URLs and HTTP) Tj ET
+BT /F1 10 Tf 52 580 Td (methods \(GET, POST, PUT, DELETE\) with standard status codes. GraphQL uses a single) Tj ET
+BT /F1 10 Tf 52 565 Td (endpoint with a strongly typed schema where clients query exact fields, avoiding over-) Tj ET
+BT /F1 10 Tf 52 550 Td (fetching and under-fetching. REST benefits from HTTP caching and simplicity, while) Tj ET
+BT /F1 10 Tf 52 535 Td (GraphQL excels for complex relational data and multiple client views.) Tj ET
+BT /F2 11 Tf 52 510 Td (Q2. Describe how React's Virtual DOM reconciliation works and explain the) Tj ET
+BT /F2 11 Tf 52 494 Td (roles of useState, useEffect, and key props in list rendering. [10 Marks]) Tj ET
+BT /F1 10 Tf 52 478 Td (Answer: React maintains an in-memory Virtual DOM tree and uses a diffing) Tj ET
+BT /F1 10 Tf 52 463 Td (reconciliation algorithm to compute minimal DOM mutations when state or props change,) Tj ET
+BT /F1 10 Tf 52 448 Td (batching updates to improve rendering performance. The useState hook manages local) Tj ET
+BT /F1 10 Tf 52 433 Td (component state and triggers re-renders on updates. The useEffect hook handles side) Tj ET
+BT /F1 10 Tf 52 418 Td (effects such as API fetching, subscriptions, and cleanup after render. Unique, stable) Tj ET
+BT /F1 10 Tf 52 403 Td (key props allow React to identify which list items changed, were added, or were) Tj ET
+BT /F1 10 Tf 52 388 Td (removed without unnecessary re-creation.) Tj ET
+BT /F2 11 Tf 52 363 Td (Q3. Compare relational \(SQL\) databases such as PostgreSQL with document NoSQL) Tj ET
+BT /F2 11 Tf 52 347 Td (databases like MongoDB in terms of schema, ACID transactions, scaling, and use) Tj ET
+BT /F2 11 Tf 52 331 Td (cases. [10 Marks]) Tj ET
+BT /F1 10 Tf 52 315 Td (Answer: Relational databases like PostgreSQL enforce a fixed schema with normalized) Tj ET
+BT /F1 10 Tf 52 300 Td (tables, foreign keys, and strict ACID transactions \(Atomicity, Consistency, Isolation,) Tj ET
+BT /F1 10 Tf 52 285 Td (Durability\), making them ideal for financial systems and complex joins. Document) Tj ET
+BT /F1 10 Tf 52 270 Td (databases like MongoDB store flexible JSON-like BSON documents, prioritize horizontal) Tj ET
+BT /F1 10 Tf 52 255 Td (sharding and high write throughput, and handle evolving or semi-structured schemas) Tj ET
+BT /F1 10 Tf 52 240 Td (well. Choosing between them depends on data consistency requirements, query) Tj ET
+BT /F1 10 Tf 52 225 Td (complexity, and scaling strategy.) Tj ET
+BT /F2 11 Tf 52 200 Td (Q4. Explain how stateless authentication using JWT \(JSON Web Tokens\) and) Tj ET
+BT /F2 11 Tf 52 184 Td (refresh tokens works, including security best practices against XSS and CSRF.) Tj ET
+BT /F2 11 Tf 52 168 Td ([10 Marks]) Tj ET
+BT /F1 10 Tf 52 152 Td (Answer: In JWT authentication, a server verifies user credentials and issues a signed) Tj ET
+BT /F1 10 Tf 52 137 Td (short-lived access token \(Header, Payload, Signature\) alongside a longer-lived refresh) Tj ET
+BT /F1 10 Tf 52 122 Td (token. The client sends the access token in the Authorization Bearer header for) Tj ET
+BT /F1 10 Tf 52 107 Td (stateless API verification, and uses the refresh token to obtain new access tokens) Tj ET
+BT /F1 10 Tf 52 92 Td (without re-authenticating. Security best practices include storing refresh tokens in) Tj ET
+BT /F1 10 Tf 52 77 Td (HttpOnly, Secure, SameSite cookies, validating signatures and expiration on every) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1234 >>
+stream
+BT /F1 10 Tf 52 740 Td (request, sanitizing inputs to prevent XSS, and enforcing CSRF protection and HTTPS.) Tj ET
+BT /F2 11 Tf 52 715 Td (Q5. Explain containerization and CI/CD deployment for a three-tier full-stack) Tj ET
+BT /F2 11 Tf 52 699 Td (application using Docker, Nginx reverse proxy, and environment configuration.) Tj ET
+BT /F2 11 Tf 52 683 Td ([10 Marks]) Tj ET
+BT /F1 10 Tf 52 667 Td (Answer: Containerization packages the frontend, backend API, and database with their) Tj ET
+BT /F1 10 Tf 52 652 Td (dependencies into isolated Docker containers orchestrated via Docker Compose or) Tj ET
+BT /F1 10 Tf 52 637 Td (Kubernetes for consistent environments across development and production. An Nginx) Tj ET
+BT /F1 10 Tf 52 622 Td (reverse proxy routes incoming HTTP/HTTPS traffic to static frontend assets and) Tj ET
+BT /F1 10 Tf 52 607 Td (forwards /api requests to the backend service while handling TLS termination and load) Tj ET
+BT /F1 10 Tf 52 592 Td (balancing. CI/CD pipelines automate linting, unit testing, container image builds, and) Tj ET
+BT /F1 10 Tf 52 577 Td (zero-downtime deployments while injecting secrets via environment variables rather) Tj ET
+BT /F1 10 Tf 52 562 Td (than hardcoding credentials.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000004548 00000 n 
+0000004684 00000 n 
+0000005970 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+6106
+%%EOF

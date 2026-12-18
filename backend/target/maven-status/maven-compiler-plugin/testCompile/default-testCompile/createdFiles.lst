@@ -1,0 +1,11 @@
+com\aes\common\ResourceAuthorizationServiceTest.class
+com\aes\answersheets\FileStorageServiceTest.class
+com\aes\auth\AuthServiceTest.class
+com\aes\similarity\SimilarAnswerServiceTest.class
+com\aes\analytics\AnalyticsServiceTest.class
+com\aes\rubrics\RubricServiceTest.class
+com\aes\evaluations\EvaluationProgressBroadcasterTest.class
+com\aes\questions\QuestionServiceTest.class
+com\aes\exams\ExamPdfImportServiceTest.class
+com\aes\similarity\AnswerSimilarityCalculatorTest.class
+com\aes\exams\ExamServiceTest.class
